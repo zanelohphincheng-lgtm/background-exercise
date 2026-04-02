@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hover Animation</title>
+    <style>
+        img {
+                width: 200px;
+                height: 200px;
+            }
+            body {
+                margin: 0px;
+                padding: 0px;
+                color: white;
+            }
+            * {
+                box-sizing: border-box;
+            }
+            .box {
+                margin: 60px auto;
+                width: 200px;
+                height: 200px;
+                background-color: rgb(10, 141, 255);
+                display: flex;
+                justify-content: center;
+                align-items: center;
+            }
+            .box:hover {
+                animation-name: changeColor;
+                animation-duration: 1s;
+                animation-fill-mode: forwards;
+            }
+            @keyframes changeColor {
+                from {
+                    background-color: rgb(10, 141, 255);
+                }
+                to {
+                    background-color: rgb(255, 68, 68);
+                    height: 250px;
+                    width: 250px;
+                    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.678);
+                }
+            }
+    </style>
+</head>
+<body>
+    <div class="box">Hover over me</div>
+</body>
+</html>

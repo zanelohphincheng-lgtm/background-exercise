@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Responsive Layout Columns</title>
+        <style>
+            header h1 {
+                text-align: center;
+            }
+            .container {
+                display: grid;
+                grid-template-columns: 1fr;
+                gap: 20px;
+                padding: 20px;
+            }
+            .card {
+                background-color: #fff;
+                border-radius: 8px;
+                box-shadow: 0 4px 10px rgba(0, 0, 0, 0.547);
+                padding: 15px;
+                display: flex;
+                flex-direction: column;
+            }
+            .card img {
+                width: 100%;
+                border-radius: 4px;
+                margin-bottom: 10px;
+            }
+            .container {
+                display: flex;
+                flex-direction: row;
+            }
+            @media (max-width: 768px) {
+                .container {
+                    display: grid;
+                    grid-template-columns: 1fr 1fr;
+                }
+                header h1 {
+                    font-size: 40px;
+                }
+            }
+            @media (max-width: 480px) {
+                .container {
+                    display: flex;
+                    flex-direction: column;
+                }
+                header h1 {
+                    font-size: 45px;
+                }
+            }
+        </style>
+    </head>
+    <body>
+        <header><h1>Responsive Layout Columns</h1></header>
+        <main class="container">
+            <article class="card">
+                <img src="https://picsum.photos/400/250?random=1" alt="Beach" />
+                <h3>Article One</h3>
+                <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Expedita cum quos qui ad a odio sunt, placeat praesentium iusto temporibus magnam culpa earum. Necessitatibus eligendi molestias repudiandae doloremque fugit blanditiis.</p>
+            </article>
+
+            <article class="card">
+                <img src="https://picsum.photos/400/250?random=2" alt="City" />
+                <h3>Article Two</h3>
+                <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Expedita cum quos qui ad a odio sunt, placeat praesentium iusto temporibus magnam culpa earum. Necessitatibus eligendi molestias repudiandae doloremque fugit blanditiis.</p>
+            </article>
+
+            <article class="card">
+                <img src="https://picsum.photos/400/250?random=3" alt="Building" />
+                <h3>Article Three</h3>
+                <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Expedita cum quos qui ad a odio sunt, placeat praesentium iusto temporibus magnam culpa earum. Necessitatibus eligendi molestias repudiandae doloremque fugit blanditiis.</p>
+            </article>
+        </main>
+    </body>
+</html>

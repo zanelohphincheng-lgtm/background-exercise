@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Responsive Product Showcase Website</title>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous" />
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+        <style>
+            .headline {
+                background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url("https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?q=80&w=1200");
+                background-size: cover;
+                background-position: center;
+                height: 80vh;
+                display: flex;
+                align-items: center;
+                color: white;
+            }
+
+            .card-img-top {
+                height: 200px;
+                object-fit: cover;
+            }
+
+            .testimonial-section {
+                background-color: #f8f9fa;
+            }
+
+            footer {
+                background-color: #212529;
+                color: white;
+            }
+        </style>
+    </head>
+    <body>
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+            <div class="container">
+                <a class="navbar-brand fw-bold" href="#">TechVision</a>
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                    <ul class="navbar-nav">
+                        <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#">Products</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#">About</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+
+        <header class="headline text-center">
+            <div class="container">
+                <h1 class="display-3 fw-bold">Discover Our Latest<br />Technology Products</h1>
+                <p class="lead mb-4">Cutting-edge devices designed to make your life easier and more connected.</p>
+                <a href="#" class="btn btn-success btn-lg px-5">Shop Now</a>
+            </div>
+        </header>
+
+        <main class="container py-5">
+            <h2 class="text-center mb-5 fw-bold">Our Featured Products</h2>
+
+            <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+                <div class="col">
+                    <div class="card h-100 shadow-sm border-0">
+                        <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?q=80&w=400" class="card-img-top" alt="Smart Watch" />
+                        <div class="card-body text-center">
+                            <h5 class="card-title fw-bold">Smart Watch Pro</h5>
+                            <p class="card-text text-muted small">Track your fitness goals and receive notifications with our advanced watch.</p>
+                            <button class="btn btn-dark w-100">Learn More</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col">
+                    <div class="card h-100 shadow-sm border-0">
+                        <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?q=80&w=400" class="card-img-top" alt="Earbuds" />
+                        <div class="card-body text-center">
+                            <h5 class="card-title fw-bold">Wireless Earbuds</h5>
+                            <p class="card-text text-muted small">Crystal clear sound and active noise cancellation for all-day comfort.</p>
+                            <button class="btn btn-dark w-100">Learn More</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col">
+                    <div class="card h-100 shadow-sm border-0">
+                        <img src="https://images.unsplash.com/photo-1558002038-1055907df827?q=80&w=400" class="card-img-top" alt="Smart Hub" />
+                        <div class="card-body text-center">
+                            <h5 class="card-title fw-bold">Smart Home Hub</h5>
+                            <p class="card-text text-muted small">Control your entire home with simple voice commands and automation.</p>
+                            <button class="btn btn-dark w-100">Learn More</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col">
+                    <div class="card h-100 shadow-sm border-0">
+                        <img src="https://static.sjcam.com/www/uploads/2023/01/SJ5000X-Elite-Black-SJCAM-Action-Camera-1.jpg" class="card-img-top" alt="Camera" />
+                        <div class="card-body text-center">
+                            <h5 class="card-title fw-bold">4K Action Camera</h5>
+                            <p class="card-text text-muted small">Capture your adventures in stunning 4K resolution with stabilization.</p>
+                            <button class="btn btn-dark w-100">Learn More</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col">
+                    <div class="card h-100 shadow-sm border-0">
+                        <img src="https://cdn.shopify.com/s/files/1/0069/9292/0627/files/magsafe-vs-wireless-charging.jpg?v=1672098235" class="card-img-top" alt="Charger" />
+                        <div class="card-body text-center">
+                            <h5 class="card-title fw-bold">Wireless Charger</h5>
+                            <p class="card-text text-muted small">Fast wireless charging for all your compatible devices with sleek design.</p>
+                            <button class="btn btn-dark w-100">Learn More</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col">
+                    <div class="card h-100 shadow-sm border-0">
+                        <img src="https://images.unsplash.com/photo-1608156639585-b3a032ef9689?q=80&w=400" class="card-img-top" alt="Speaker" />
+                        <div class="card-body text-center">
+                            <h5 class="card-title fw-bold">Bluetooth Speaker</h5>
+                            <p class="card-text text-muted small">Take your music anywhere with this waterproof, portable speaker.</p>
+                            <button class="btn btn-dark w-100">Learn More</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <section class="testimonial-section py-5">
+            <div class="container">
+                <h2 class="text-center mb-5 fw-bold">What Our Customers Say</h2>
+                <div class="row row-cols-1 row-cols-md-3 g-4">
+                    <div class="col text-center p-4">
+                        <div class="bg-white p-4 rounded shadow-sm h-100 border border-light">
+                            <p class="fst-italic text-muted">"The Smart Watch Pro has completely changed how I track my fitness. Every detail is perfect!"</p>
+                            <h6 class="fw-bold mb-0">Sarah Johnson</h6>
+                            <p class="fs-6">Fitness Enthusiast</p>
+                        </div>
+                    </div>
+
+                    <div class="col text-center p-4">
+                        <div class="bg-white p-4 rounded shadow-sm h-100 border border-light">
+                            <p class="fst-italic text-muted">"The sound quality is insane for the price. I use them every single day for production."</p>
+                            <h6 class="fw-bold mb-0">Michael Chen</h6>
+                            <p class="fs-6">Music Producer</p>
+                        </div>
+                    </div>
+
+                    <div class="col text-center p-4">
+                        <div class="bg-white p-4 rounded shadow-sm h-100 border border-light">
+                            <p class="fst-italic text-muted">"The Smart Home Hub was so easy to set up. I can control everything from my bed."</p>
+                            <h6 class="fw-bold mb-0">Emily Rodriguez</h6>
+                            <p class="fs-6">Interior Designer</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <footer class="py-4 text-center mt-auto">
+            <div class="container">
+                <p class="mb-0">&copy 2026 TechVision. All rights reserved.</p>
+            </div>
+        </footer>
+    </body>
+</html>
